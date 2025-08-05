@@ -1,24 +1,16 @@
 {
-  "name": "mern-blog",
+  "name": "mern-blog-api",
   "version": "1.0.0",
-  "description": "Mern app to learn fullstack development",
+  "description": "MERN backend for articles API",
   "main": "server.js",
   "scripts": {
-    "server": "nodemon server",
-    "client": "npm start --prefix client",
-    "dev": "concurrently \"npm run server\" \"npm run client\""
+    "start": "node server.js"
   },
-  "keywords": [],
-  "author": "Tech Academy",
+  "author": "Ajay Paluri",
   "license": "ISC",
   "dependencies": {
     "cors": "^2.8.5",
     "express": "^4.18.1",
     "mongodb": "^4.7.0"
-  },
-  "devDependencies": {
-    "concurrently": "^7.6.0",
-    "nodemon": "^2.0.22",
-    "tailwindcss": "^3.4.0"
   }
 }
